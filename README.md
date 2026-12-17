@@ -1,19 +1,15 @@
 
-<div align="center">
+<div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:190B2E,30:4C1D95,65:7E22CE,100:C084FC&height=220&section=header&text=Lakshana%20V&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Curious%20Mind.%20Creative%20Code.&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
+<img src="assets/Anime%20Coder%20in%20a%20Purple%20Tech%20Workspace.png" width="280" align="right" alt="Anime Coder"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=45&lines=Turning+Ideas+Into+Projects" />
+<h1 align="left">Lakshana V</h1>
 
-<br/>
+**Curious Mind. Creative Code.**
 
-<img src="https://user-images.githubusercontent.com/74038190/216656977-05a9b6b6-5b5c-4e4e-9f3a-1c5f8e9b6b8e.gif" width="55%" alt="Animated purple divider"/>
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=C084FC&center=false&vCenter=true&width=500&height=45&lines=Turning+Ideas+Into+Projects" />
 
 **Pre-Final Year | Computer Science & Engineering**
-
-<br/>
 
 <a href="https://github.com/Lakshana907">
 <img src="https://img.shields.io/badge/GitHub-25113D?style=for-the-badge&logo=github&logoColor=white"/>
@@ -25,7 +21,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
+<br clear="right"/>
 
 ---
 
@@ -118,6 +114,5 @@ I enjoy experimenting with different technologies, working on projects, solving 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:190B2E,30:4C1D95,65:9333EA,100:E879F9&height=150&section=footer&animation=twinkling" width="100%"/>
 
 </div>
